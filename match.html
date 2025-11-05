@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matchmaking 💜 | SkillSwap</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    function findMatch() {
+      const skills = ["Cooking", "Drawing", "Coding", "Singing", "Dancing"];
+      const random = skills[Math.floor(Math.random() * skills.length)];
+      document.getElementById("matchResult").textContent = "You’ve been matched with someone who loves " + random + "! 💕";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>SkillSwap 💜</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="tutorials.html">Tutorials</a>
+      <a href="match.html">Matchmaking</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <div class="page-container">
+    <h3>💞 Find Your Skill Match!</h3>
+    <p>Click below to meet a learning buddy with a skill you’d love to swap 💜</p>
+    <button class="cute-btn" onclick="findMatch()">Find My Match 🌷</button>
+    <p id="matchResult" style="margin-top:20px; font-weight:bold;"></p>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 SkillSwap | Made with 💜 pastel hearts & creativity 🌷</p>
+  </footer>
+</body>
+</html>
